@@ -39,6 +39,22 @@
             "every": 6,
             "count": 112
           }
+        },
+        {
+          "number": 3,
+          "id": "s01e03",
+          "title": "Almost Near-O's",
+          "runtime": 512,
+          "synopsis": "Marcus loses his cereal to a television nobody plugged in. By the time he pours another bowl and gets back downstairs, the floor is lava, the robot is singing, and Walt and Leonard have a secret of their own. Then Leonard shows everybody what it looks like in there.",
+          "short": "The floor is lava, and Leonard is showing everyone space.",
+          "image": "assets/art/s01e03.jpg",
+          "video": "episodes/s01e03/r1/index.m3u8",
+          "thumbs": {
+            "src": "episodes/s01e03/r1/thumbs.jpg",
+            "cols": 10,
+            "every": 5,
+            "count": 103
+          }
         }
       ]
     }
