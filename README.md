@@ -1,0 +1,49 @@
+[![That 2027 Show: the whole cast in a wood-paneled basement](assets/art/readme.jpg)](https://jgriffith3433.github.io/that-2027-show/)
+
+# That 2027 Show
+
+**An animated sitcom in development, starting with the pilot.**
+
+Seven people, one basement, and a year that is right there. Nothing much happens down here. That is sort of the point.
+
+### ▶ [Watch it here](https://jgriffith3433.github.io/that-2027-show/)
+
+## Episodes
+
+| | Title | Length | Status |
+|---|---|---|---|
+| **S1 E1** | [Oh My God, 2027 Is Near](https://jgriffith3433.github.io/that-2027-show/#watch/s01e01) (Pilot) | 13 min | **Out now** |
+| **S1 E2** | Title to come | | In development |
+
+**The pilot:** Doug looks at the calendar and the calendar looks back. So he digs up the coffee can where everyone wrote down one promise for the year, and it turns out his wife's says something else now.
+
+## Who's in the basement
+
+| | |
+|---|---|
+| **Doug Pulaski** | Has a binder for the year and a smaller one for snacks |
+| **Denise Pulaski** | Can fix anything, and built the robot |
+| **Josie Pulaski** | Grew two and a half inches. Tells the story years later |
+| **Lorraine Pulaski** | Doug's mother. Was nicer for most of March |
+| **Marcus Bell** | Always eating. Might live here |
+| **Walt Kowalski** | Waiting for Carol. Still in the suit |
+| **Leonard** | Is a robot. Is having a wonderful time |
+
+## Adding an episode
+
+The site reads everything from [`episodes.json`](episodes.json). With [Node](https://nodejs.org) and [ffmpeg](https://ffmpeg.org) installed:
+
+1. Turn the finished video into streaming files:
+   ```
+   node tools/add-episode.mjs "path/to/episode.mp4" s01e02
+   ```
+2. Replace the "in development" entry in `episodes.json` with the block it prints, and fill in the title, synopsis and picture.
+3. Commit and push. The page updates in a few minutes.
+
+GitHub limits a published site to 1 GB, and an episode this long takes roughly a third of that. When it fills up, put new episodes in a second repo with its own GitHub page and use the full address in `video` and `thumbs.src`. The player accepts either.
+
+To try the page on your own computer, run `npx serve` in this folder.
+
+## Credits
+
+See [CREDITS.md](CREDITS.md).

@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>That 2027 Show: watch the pilot</title>
+<meta name="description" content="Seven people, one basement, and a year that is right there. An animated sitcom in development, starting with the pilot.">
+<meta name="theme-color" content="#120a07">
+<meta property="og:type" content="video.tv_show">
+<meta property="og:title" content="That 2027 Show">
+<meta property="og:description" content="An animated sitcom in development. Watch season 1, episode 1: Oh My God, 2027 Is Near.">
+<meta property="og:image" content="https://jgriffith3433.github.io/that-2027-show/assets/art/share.jpg">
+<meta property="og:url" content="https://jgriffith3433.github.io/that-2027-show/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/art/icon.png">
+<link rel="preload" href="assets/fonts/shrikhand-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/art/hero.jpg" as="image">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="bar" id="bar">
+  <a class="mark" href="#" aria-label="That 2027 Show, home"><img src="assets/art/logo.png" alt=""></a>
+  <nav aria-label="Main"><a href="#episodes">Episodes</a><a href="#moments">Moments</a><a href="#cast">Cast</a><a href="https://github.com/jgriffith3433/that-2027-show">GitHub</a></nav>
+</header>
+<main id="page">
+  <section class="hero">
+    <img class="backdrop" src="assets/art/hero.jpg" alt="All seven characters sitting in a circle in a wood-paneled basement full of balloons and string lights">
+    <div class="pitch">
+      <p class="stage"><i></i>In development. The pilot is out now.</p>
+      <h1><img src="assets/art/logo.png" alt="That 2027 Show"></h1>
+      <p class="which" id="heroWhich"></p>
+      <p class="ep" id="heroEp"></p>
+      <p class="say" id="heroSay"></p>
+      <div class="go"><a class="play" id="heroPlay" href="#"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5v17l14-8.5z"/></svg><span>Play the pilot</span></a><a class="more" href="#episodes">All episodes</a></div>
+    </div>
+  </section>
+  <div class="rows">
+    <section id="episodes" aria-labelledby="hE"><h2 id="hE">Season 1</h2><p class="sub" id="seasonNote"></p><div class="rail big" id="eps"></div></section>
+    <section id="moments" aria-labelledby="hM"><h2 id="hM">Jump to a moment</h2><div class="rail" id="moms"></div></section>
+    <section id="cast" aria-labelledby="hC"><h2 id="hC">Who's in the basement</h2><div class="rail" id="people"></div></section>
+  </div>
+  <footer><p>That 2027 Show is made one episode at a time. New episodes appear here as they're finished.</p><p><a href="https://github.com/jgriffith3433/that-2027-show">Follow along on GitHub</a> · <a href="https://github.com/jgriffith3433/that-2027-show/blob/main/CREDITS.md">Credits</a></p></footer>
+</main>
+<div class="player" id="player" hidden role="dialog" aria-modal="true" aria-label="Episode player">
+  <video id="v" playsinline preload="metadata"></video>
+  <div class="wait" id="wait" hidden></div>
+  <div class="ui" id="ui">
+    <div class="top"><button id="back" aria-label="Back to the show page"><svg viewBox="0 0 24 24"><path d="M20 11H7.8l5.6-5.6L12 4l-8 8 8 8 1.4-1.4L7.8 13H20z"/></svg></button><p><b id="pt"></b><span id="ps"></span></p></div>
+    <button class="skip" id="skip" hidden>Skip intro</button>
+    <div class="ctl">
+      <div class="seek" id="seek" role="slider" tabindex="0" aria-label="Position in the episode" aria-valuemin="0"><div class="track"><div class="buf" id="buf"></div><div class="fill" id="fill"></div></div><div class="knob" id="knob"></div><div class="peek" id="peek" hidden><div id="peekImg"></div><span id="peekT"></span></div></div>
+      <div class="btns">
+        <button id="pp" aria-label="Play or pause"></button>
+        <button id="b10" aria-label="Back 10 seconds"><svg viewBox="0 0 24 24"><path d="M12 5V1.5L7 6.5l5 5V7a6 6 0 1 1-6 6H4a8 8 0 1 0 8-8z"/></svg><em>10</em></button>
+        <button id="f10" aria-label="Forward 10 seconds"><svg viewBox="0 0 24 24"><path d="M12 5V1.5l5 5-5 5V7a6 6 0 1 0 6 6h2a8 8 0 1 1-8-8z"/></svg><em>10</em></button>
+        <button id="mute" aria-label="Mute or unmute"></button><input id="vol" type="range" min="0" max="1" step=".05" aria-label="Volume">
+        <span class="time" id="time"></span><button id="fs" aria-label="Full screen"><svg viewBox="0 0 24 24"><path d="M4 9V4h5v2H6v3zm11-5h5v5h-2V6h-3zM6 15v3h3v2H4v-5zm12 0h2v5h-5v-2h3z"/></svg></button>
+      </div>
+    </div>
+  </div>
+  <div class="end" id="end" hidden><p class="stage"><i></i><span id="endNote"></span></p><h2 id="endT"></h2><div class="go"><button class="play" id="again"><span>Watch again</span></button><button class="more" id="leave">Back to the show</button></div></div>
+  <p class="oops" id="oops" hidden></p>
+</div>
+<noscript><p class="oops">This page needs JavaScript to play episodes. The show's page on GitHub has everything else.</p></noscript>
+<script src="vendor/hls.light.min.js" defer></script><script src="app.js" defer></script>
+</body>
+</html>
