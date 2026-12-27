@@ -2,7 +2,7 @@
 
 # That 2027 Show
 
-**An animated sitcom in development, starting with the pilot.**
+**An animated sitcom in development.**
 
 Seven people, one basement, and a year that is right there. Nothing much happens down here. That is sort of the point.
 
@@ -13,9 +13,11 @@ Seven people, one basement, and a year that is right there. Nothing much happens
 | | Title | Length | Status |
 |---|---|---|---|
 | **S1 E1** | [Oh My God, 2027 Is Near](https://jgriffith3433.github.io/that-2027-show/#watch/s01e01) (Pilot) | 13 min | **Out now** |
-| **S1 E2** | Title to come | | In development |
+| **S1 E2** | [The Secret](https://jgriffith3433.github.io/that-2027-show/#watch/s01e02) | 11 min | **Out now** |
 
 **The pilot:** Doug looks at the calendar and the calendar looks back. So he digs up the coffee can where everyone wrote down one promise for the year, and it turns out his wife's says something else now.
+
+**The Secret:** Leonard would like somebody to deal with the draft upstairs. So for the first time in the history of the show, the family leaves the basement, and comes right back down with something they've all agreed not to mention.
 
 ## Who's in the basement
 
@@ -37,7 +39,7 @@ The site reads everything from [`episodes.json`](episodes.json). With [Node](htt
    ```
    node tools/add-episode.mjs "path/to/episode.mp4" s01e02
    ```
-2. Replace the "in development" entry in `episodes.json` with the block it prints, and fill in the title, synopsis and picture.
+2. Add the block it prints to `episodes.json`, and fill in the title, synopsis and picture.
 3. Commit and push. The page updates in a few minutes.
 
 GitHub limits a published site to 1 GB, and an episode this long takes roughly a third of that. When it fills up, put new episodes in a second repo with its own GitHub page and use the full address in `video` and `thumbs.src`. The player accepts either.

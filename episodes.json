@@ -2,7 +2,6 @@
   "seasons": [
     {
       "number": 1,
-      "note": "The show is being made right now. The pilot is finished, and the rest of the season is on its way.",
       "episodes": [
         {
           "number": 1,
@@ -23,102 +22,25 @@
           "intro": [
             116.4,
             173.2
-          ],
-          "moments": [
-            {
-              "t": 225,
-              "title": "Marcus learns to cook",
-              "about": "Last August. The pan is empty.",
-              "image": "assets/art/m-august.jpg"
-            },
-            {
-              "t": 257,
-              "title": "The nine quiet days",
-              "about": "Last March. Lorraine loses her voice and finds a pen.",
-              "image": "assets/art/m-march.jpg"
-            },
-            {
-              "t": 318,
-              "title": "Walt makes a call",
-              "about": "Last July. The porch light is on.",
-              "image": "assets/art/m-july.jpg"
-            },
-            {
-              "t": 495,
-              "title": "Leonard wakes up",
-              "about": "Last May. He has one question.",
-              "image": "assets/art/m-may.jpg"
-            },
-            {
-              "t": 514,
-              "title": "Everybody writes one down",
-              "about": "Last January. Doug has envelopes.",
-              "image": "assets/art/m-january.jpg"
-            },
-            {
-              "t": 546,
-              "title": "A talk by the dryer",
-              "about": "It is a very nice folder.",
-              "image": "assets/art/m-dryer.jpg"
-            },
-            {
-              "t": 618,
-              "title": "The sandwich",
-              "about": "Last October. It has her name on it.",
-              "image": "assets/art/m-october.jpg"
-            },
-            {
-              "t": 720,
-              "title": "A quiet place to live",
-              "about": "Last September. Nobody ever comes down here.",
-              "image": "assets/art/m-september.jpg"
-            }
           ]
         },
         {
           "number": 2,
           "id": "s01e02",
-          "title": "Title to come",
-          "short": "Somebody from Tucson has a question about the robot."
+          "title": "The Secret",
+          "runtime": 670,
+          "synopsis": "Leonard would like somebody to deal with the draft upstairs. So for the first time in the history of the show, the family leaves the basement, and comes right back down with something they've all agreed not to mention.",
+          "short": "The family goes upstairs. They would rather not talk about it.",
+          "image": "assets/art/s01e02.jpg",
+          "video": "episodes/s01e02/r1/index.m3u8",
+          "thumbs": {
+            "src": "episodes/s01e02/r1/thumbs.jpg",
+            "cols": 10,
+            "every": 6,
+            "count": 112
+          }
         }
       ]
-    }
-  ],
-  "cast": [
-    {
-      "name": "Doug Pulaski",
-      "about": "Has a binder for the year and a smaller one for snacks.",
-      "image": "assets/art/cast-doug.jpg"
-    },
-    {
-      "name": "Marcus Bell",
-      "about": "Always eating. Might live here.",
-      "image": "assets/art/cast-marcus.jpg"
-    },
-    {
-      "name": "Lorraine Pulaski",
-      "about": "Doug's mother. Was nicer for most of March.",
-      "image": "assets/art/cast-lorraine.jpg"
-    },
-    {
-      "name": "Walt Kowalski",
-      "about": "Waiting for Carol. Still in the suit.",
-      "image": "assets/art/cast-walt.jpg"
-    },
-    {
-      "name": "Denise Pulaski",
-      "about": "Can fix anything, and built the robot.",
-      "image": "assets/art/cast-denise.jpg"
-    },
-    {
-      "name": "Josie Pulaski",
-      "about": "Grew two and a half inches. Tells the story years later.",
-      "image": "assets/art/cast-josie.jpg"
-    },
-    {
-      "name": "Leonard",
-      "about": "Is a robot. Is having a wonderful time.",
-      "image": "assets/art/cast-leonard.jpg"
     }
   ]
 }

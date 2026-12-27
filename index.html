@@ -3,41 +3,39 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>That 2027 Show: watch the pilot</title>
-<meta name="description" content="Seven people, one basement, and a year that is right there. An animated sitcom in development, starting with the pilot.">
+<title>That 2027 Show</title>
+<meta name="description" content="Seven people, one basement, and a year that is right there. An animated sitcom in development.">
 <meta name="theme-color" content="#120a07">
 <meta property="og:type" content="video.tv_show">
 <meta property="og:title" content="That 2027 Show">
-<meta property="og:description" content="An animated sitcom in development. Watch season 1, episode 1: Oh My God, 2027 Is Near.">
+<meta property="og:description" content="An animated sitcom in development. Watch every episode so far.">
 <meta property="og:image" content="https://jgriffith3433.github.io/that-2027-show/assets/art/share.jpg">
 <meta property="og:url" content="https://jgriffith3433.github.io/that-2027-show/">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="assets/art/icon.png">
 <link rel="preload" href="assets/fonts/shrikhand-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/art/hero.jpg" as="image">
-<link rel="stylesheet" href="style.css?2">
+<link rel="stylesheet" href="style.css?3">
 </head>
 <body>
 <header class="bar" id="bar">
   <a class="mark" href="#" aria-label="That 2027 Show, home"><img src="assets/art/logo.png" alt=""></a>
-  <nav aria-label="Main"><a href="#episodes">Episodes</a><a href="#moments">Moments</a><a href="#cast">Cast</a><a href="https://github.com/jgriffith3433/that-2027-show">GitHub</a></nav>
+  <nav aria-label="Main"><a href="https://github.com/jgriffith3433/that-2027-show">GitHub</a></nav>
 </header>
 <main id="page">
   <section class="hero">
     <img class="backdrop" src="assets/art/hero.jpg" alt="All seven characters sitting in a circle in a wood-paneled basement full of balloons and string lights">
     <div class="pitch">
-      <p class="stage"><i></i>In development. The pilot is out now.</p>
+      <p class="stage"><i></i><span id="heroStage">In development</span></p>
       <h1><img src="assets/art/logo.png" alt="That 2027 Show"></h1>
       <p class="which" id="heroWhich"></p>
       <p class="ep" id="heroEp"></p>
       <p class="say" id="heroSay"></p>
-      <div class="go"><a class="play" id="heroPlay" href="#"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5v17l14-8.5z"/></svg><span>Play the pilot</span></a><a class="more" href="#episodes">All episodes</a></div>
+      <div class="go"><a class="play" id="heroPlay" href="#"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5v17l14-8.5z"/></svg><span>Play</span></a></div>
     </div>
   </section>
   <div class="rows">
-    <section id="episodes" aria-labelledby="hE"><h2 id="hE">Season 1</h2><p class="sub" id="seasonNote"></p><div class="rail big" id="eps"></div></section>
-    <section id="moments" aria-labelledby="hM"><h2 id="hM">Jump to a moment</h2><div class="rail" id="moms"></div></section>
-    <section id="cast" aria-labelledby="hC"><h2 id="hC">Who's in the basement</h2><div class="rail" id="people"></div></section>
+    <section id="episodes" aria-labelledby="hE"><h2 id="hE">Season 1</h2><div class="grid" id="eps"></div></section>
   </div>
   <footer><p>That 2027 Show is made one episode at a time. New episodes appear here as they're finished.</p><p><a href="https://github.com/jgriffith3433/that-2027-show">Follow along on GitHub</a> · <a href="https://github.com/jgriffith3433/that-2027-show/blob/main/CREDITS.md">Credits</a></p></footer>
 </main>
@@ -62,6 +60,6 @@
   <p class="oops" id="oops" hidden></p>
 </div>
 <noscript><p class="oops">This page needs JavaScript to play episodes. The show's page on GitHub has everything else.</p></noscript>
-<script src="vendor/hls.light.min.js" defer></script><script src="app.js?2" defer></script>
+<script src="vendor/hls.light.min.js" defer></script><script src="app.js?3" defer></script>
 </body>
 </html>

@@ -1,7 +1,7 @@
 # Credits
 
 - **Characters:** built on the [Microsoft Rocketbox Avatar Library](https://github.com/microsoft/Microsoft-Rocketbox) (MIT licence)
-- **Voices, theme song, underscore and most audience laughs:** made with [ElevenLabs](https://elevenlabs.io)
+- **Voices, theme song, underscore, some storm sounds and most audience laughs:** made with [ElevenLabs](https://elevenlabs.io)
 - **3D engine:** [three.js](https://threejs.org) (MIT licence)
 - **Lip sync:** [Rhubarb Lip Sync](https://github.com/DanielSWolf/rhubarb-lip-sync) (MIT licence)
 - **Video player:** [hls.js](https://github.com/video-dev/hls.js) (Apache 2.0, see `vendor/hls.LICENSE`)
