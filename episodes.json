@@ -13,9 +13,9 @@
           "synopsis": "Doug looks at the calendar and the calendar looks back. So he digs up the coffee can where everyone wrote down one promise for the year, and it turns out his wife's says something else now.",
           "short": "Doug opens the coffee can, and Denise's promise is blank.",
           "image": "assets/art/s01e01.jpg",
-          "video": "episodes/s01e01/index.m3u8",
+          "video": "episodes/s01e01/r2/index.m3u8",
           "thumbs": {
-            "src": "episodes/s01e01/thumbs.jpg",
+            "src": "episodes/s01e01/r2/thumbs.jpg",
             "cols": 10,
             "every": 7,
             "count": 114
