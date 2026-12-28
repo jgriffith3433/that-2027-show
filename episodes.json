@@ -57,6 +57,16 @@
      "short": "Leonard puts Denise in the fridge. There is a second basement.",
      "image": "assets/art/s01e05.jpg",
      "youtube": "l8VbZE2FpzM"
+    },
+    {
+     "number": 6,
+     "id": "s01e06",
+     "title": "The Fine Print",
+     "runtime": 608,
+     "synopsis": "Josie asks why everybody has to be in the basement, and then asks the wrong question. Leonard presses a button, Pierce Hawkes gets explained at length, somebody very lovely is waiting on the third floor down, and Walt goes out for the evening without leaving the room.",
+     "short": "There is a third basement. Walt meets Leona. All of her.",
+     "image": "assets/art/s01e06.jpg",
+     "youtube": "5pmkvsA9pl4"
     }
    ]
   }
