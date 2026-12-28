@@ -39,16 +39,13 @@ Seven people, one basement, and a year that is right there. Nothing much happens
 
 ## Adding an episode
 
-The site reads everything from [`episodes.json`](episodes.json). With [Node](https://nodejs.org) and [ffmpeg](https://ffmpeg.org) installed:
+The site reads everything from [`episodes.json`](episodes.json).
 
-1. Turn the finished video into streaming files:
-   ```
-   node tools/add-episode.mjs "path/to/episode.mp4" s01e02
-   ```
-2. Add the block it prints to `episodes.json`, and fill in the title, synopsis and picture.
+1. Put the episode on YouTube. In the studio, press **YouTube**, then **Upload**.
+2. Add a block to `episodes.json` with the title, synopsis, runtime in seconds, picture, and `"youtube"` set to the video's id (the part after `youtu.be/`).
 3. Commit and push. The page updates in a few minutes.
 
-GitHub limits a published site to 1 GB, and an episode this long takes roughly a third of that. When it fills up, put new episodes in a second repo with its own GitHub page and use the full address in `video` and `thumbs.src`. The player accepts either.
+`tools/add-episode.mjs` still turns a video into streaming files for hosting it here instead, but GitHub limits a published site to 1 GB.
 
 To try the page on your own computer, run `npx serve` in this folder.
 

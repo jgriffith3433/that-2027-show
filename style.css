@@ -42,3 +42,8 @@ footer{border-top:1px solid #3a2317;padding:30px var(--edge) 48px;color:var(--di
 .end{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:14px;padding:var(--edge);background:rgba(18,10,7,.93)}.end h2{margin:0 0 10px;font-size:clamp(28px,4.4vw,52px);max-width:18ch}.oops{position:absolute;inset:auto 0 40%;margin:0;padding:0 24px;text-align:center}
 @media(max-width:700px){.pitch .stage{display:none}.bar{gap:10px;padding-block:8px}.bar nav a{padding:12px 7px;font-size:14px}.mark img{height:36px}.hero{min-height:76svh}.backdrop{height:64%;object-position:52% 40%}.hero:after{background:linear-gradient(0deg,var(--bg) 38%,rgba(18,10,7,.1) 72%,rgba(18,10,7,.5))}.pitch{padding-bottom:36px}.pitch h1 img{width:190px}#vol{display:none}.play,.more{padding:0 18px;font-size:16px}.pitch{padding-top:90px}.ui .skip{bottom:124px}.top b{font-size:16px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}.wait{animation-duration:3s}}
+
+/* episodes that play from YouTube: its own controls, our back button */
+#yt{position:absolute;inset:64px 0 0;width:100%;height:calc(100% - 64px);border:0;background:#000}
+.player.tube video,.player.tube .ctl,.player.tube .skip{display:none}
+.player.tube .ui{pointer-events:none;background:none}.player.tube .top{pointer-events:auto}
