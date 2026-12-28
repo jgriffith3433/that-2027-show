@@ -16,6 +16,7 @@ Seven people, one basement, and a year that is right there. Nothing much happens
 | **S1 E2** | [The Secret](https://jgriffith3433.github.io/that-2027-show/#watch/s01e02) | 11 min | **Out now** |
 | **S1 E3** | [Almost Near-O's](https://jgriffith3433.github.io/that-2027-show/#watch/s01e03) | 9 min | **Out now** |
 | **S1 E4** | [That's a Lot of Secrets](https://jgriffith3433.github.io/that-2027-show/#watch/s01e04) | 12 min | **Out now** |
+| **S1 E5** | [Those Are the Terms](https://jgriffith3433.github.io/that-2027-show/#watch/s01e05) | 12 min | **Out now** |
 
 **The pilot:** Doug looks at the calendar and the calendar looks back. So he digs up the coffee can where everyone wrote down one promise for the year, and it turns out his wife's says something else now.
 
@@ -24,6 +25,8 @@ Seven people, one basement, and a year that is right there. Nothing much happens
 **Almost Near-O's:** Marcus loses his cereal to a television nobody plugged in. By the time he gets back downstairs, the floor is lava, the robot is singing, and Walt and Leonard have a secret of their own.
 
 **That's a Lot of Secrets:** Leonard tries to explain New Year's, and it does not go well. Then Denise finds a photo inside him that nobody remembers taking. The family opens an investigation, and it turns out everybody has been telling the robot things at night. He would like to stop holding them.
+
+**Those Are the Terms:** Marcus explains the terms: whatever Leonard does is Denise's fault. She takes it badly, Leonard launches a support sequence, and somebody ends up in the refrigerator. Also, there is a second basement. Nobody asked.
 
 ## Who's in the basement
 
