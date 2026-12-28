@@ -55,6 +55,22 @@
             "every": 5,
             "count": 103
           }
+        },
+        {
+          "number": 4,
+          "id": "s01e04",
+          "title": "That's a Lot of Secrets",
+          "runtime": 746,
+          "synopsis": "Leonard tries to explain New Year's, and it does not go well. Then Denise finds a photo inside him that nobody remembers taking. The family opens an investigation, and it turns out everybody has been telling the robot things at night. He would like to stop holding them.",
+          "short": "Everybody has been telling Leonard their secrets. He's full.",
+          "image": "assets/art/s01e04.jpg",
+          "video": "episodes/s01e04/r1/index.m3u8",
+          "thumbs": {
+            "src": "episodes/s01e04/r1/thumbs.jpg",
+            "cols": 10,
+            "every": 7,
+            "count": 107
+          }
         }
       ]
     }
