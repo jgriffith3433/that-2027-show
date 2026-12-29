@@ -18,6 +18,7 @@ Seven people, one basement, and a year that is right there. Nothing much happens
 | **S1 E4** | [That's a Lot of Secrets](https://jgriffith3433.github.io/that-2027-show/#watch/s01e04) | 12 min | **Out now** |
 | **S1 E5** | [Those Are the Terms](https://jgriffith3433.github.io/that-2027-show/#watch/s01e05) | 12 min | **Out now** |
 | **S1 E6** | [The Fine Print](https://jgriffith3433.github.io/that-2027-show/#watch/s01e06) | 10 min | **Out now** |
+| **S1 E7** | [Normal People](https://jgriffith3433.github.io/that-2027-show/#watch/s01e07) (Season Finale) | 10 min | **Out now** |
 
 **The pilot:** Doug looks at the calendar and the calendar looks back. So he digs up the coffee can where everyone wrote down one promise for the year, and it turns out his wife's says something else now.
 
@@ -30,6 +31,8 @@ Seven people, one basement, and a year that is right there. Nothing much happens
 **Those Are the Terms:** Marcus explains the terms: whatever Leonard does is Denise's fault. She takes it badly, Leonard launches a support sequence, and somebody ends up in the refrigerator. Also, there is a second basement. Nobody asked.
 
 **The Fine Print:** Josie asks why everybody has to be in the basement, and then asks the wrong question. Leonard presses a button, Pierce Hawkes gets explained at length, somebody very lovely is waiting on the third floor down, and Walt goes out for the evening without leaving the room.
+
+**Normal People:** Season finale. Three people in the basement still haven't had their minds blown, and the other four can't let that go. There is a chase up nine stairs, an indoor bonfire, some ketchup and an arm. Then Doug, Lorraine and Marcus get one mind between them, and it wants to go outside.
 
 ## Who's in the basement
 
